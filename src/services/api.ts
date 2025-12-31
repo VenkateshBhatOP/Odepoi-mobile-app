@@ -1,6 +1,8 @@
 export type HttpMethod = "GET" | "POST" | "PUT" | "PATCH" | "DELETE";
 
-const API_BASE_URL = "https://api.example.com"; // replace with real backend
+import { BASE_API_URL } from "@env";
+
+const API_BASE_URL = BASE_API_URL;
 
 export async function apiRequest<T>(
   path: string,
